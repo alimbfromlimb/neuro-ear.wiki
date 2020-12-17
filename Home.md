@@ -16,7 +16,7 @@ As for the only model uploaded at the moment, it is capable of performing musica
 
 ![](https://github.com/alimbfromlimb/neuro-ear/blob/master/select_wiki.png)
 
-Note that disregarding of your audio length, you'll only see a window corresponding to the first 25 seconds.
+Note that disregarding of your audio length, you'll only see a window corresponding to the first 25 seconds (if a file is shorter, say 20 seconds, the rest 5 secs will be left blank on a diagram).
 After upload, you'll be redirected to a page with results, where you will see a probability map, which looks something like that:
 
 
