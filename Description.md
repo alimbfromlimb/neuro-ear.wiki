@@ -26,7 +26,7 @@ Each rectangle represents probability of an accordion, a guitar, a piano and a v
 
 All you have to do is:
 1. Register on Google Cloud platform
-2. Install docker on your local machine
+2. Install Docker on your local machine
 3. Download this repo:
 
 ```bash
@@ -35,7 +35,7 @@ git clone https://github.com/alimbfromlimb/neuro-ear.git
 
 Edit it according to your needs (write backend for your models and add description)
 
-4. Then test it locally using docker.
+4. Then, test it locally using Docker.
 
 ```bash
 docker build -t neuro-ear neuro-ear/
