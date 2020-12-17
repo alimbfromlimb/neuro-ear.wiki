@@ -1,5 +1,12 @@
-Welcome to the neuro-ear wiki!
+# Documentation and FAQ
 
-# What is Neuro-Ear?
+## What is the website https://bukharaev-alim.uk.r.appspot.com for?
 
-A website was written using which I (Alim Bukharaev) could show my Machine Learning projects to my friends, family and potential employers. At the moment, only one project is ready (Neuro-Ear per se, a model capable of musical instruments detection). All the front-end of the web-site was based on  
+I (Alim Bukharaev) wanted to be able to show my Machine Learning projects to my friends, family and potential employers. Most importantly, it was crucial for me that these people were able to try the models out themselves. For that reason, an interactive website was written using the Google Cloud platform. At the moment, only one project is ready for use (Neuro-Ear per se, a model capable of musical instruments detection). All the front-end of the web-site was based on the Me & Family free Bootstrap Family Website Template https://bootstrapmade.com/family-multipurpose-html-bootstrap-template-free/ . They do beautiful free web templates, so I highly recommend checking them out.
+
+## What can I do with it?
+
+As for the only model uploaded at the moment, it is capable of performing musical instrument classification on .wav files. It is highly recommended that the audio is from 4 to 30 seconds long (for better performance and to avoid any crashes).
+
+To classify your file, go to https://bukharaev-alim.uk.r.appspot.com/classify , scroll down and click on the "Select Audio" button, select the file you want to classify and click "Upload". After that, you will be redirected to a page with results.
+
