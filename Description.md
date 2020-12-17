@@ -33,7 +33,7 @@ All you have to do is:
 git clone https://github.com/alimbfromlimb/neuro-ear.git
 ```
 
-Edit it according to your needs (write backend for your models and add description)
+Edit it according to your needs (write backend for your models and describe them, use some other frontend)
 
 4. Then, test it locally using Docker.
 
