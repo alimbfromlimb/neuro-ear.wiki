@@ -45,7 +45,6 @@ docker run -p 8080:8080 neuro-ear
 5. If everything works as it should, upload it to the Google Cloud:
 
 ```bash
-git clone https://github.com/alimbfromlimb/neuro-ear.git
 cd neuro-ear
 gcloud app deploy
 ```
