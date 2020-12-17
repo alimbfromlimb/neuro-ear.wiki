@@ -8,6 +8,7 @@
 
 I (Alim Bukharaev) wanted to be able to show my Machine Learning projects to my friends, family and potential employers. Most importantly, it was crucial for me that these people were able to try the models out themselves. For that reason, an interactive website was written using the Google Cloud platform. At the moment, only one project is ready for use (Neuro-Ear per se, a model capable of musical instruments detection). All the front-end of the web-site was based on the Me & Family free Bootstrap Family Website Template https://bootstrapmade.com/family-multipurpose-html-bootstrap-template-free/ . They do beautiful free web templates, so I highly recommend checking them out.
 
+
 ## What can I do with it?
 
 As for the only model uploaded at the moment, it is capable of performing musical instrument classification on .wav files. It is highly recommended that the audio is from 4 to 30 seconds long (for better performance and to avoid any crashes). To see what instruments are likely to be played on the audio file of your choice, go to https://bukharaev-alim.uk.r.appspot.com/classify , scroll down and click on the "Select audio" button, select the audio and click "Upload".
@@ -19,7 +20,7 @@ After that, you'll be redirected to a page with results, where you will see a pr
 
 ![](https://github.com/alimbfromlimb/neuro-ear/blob/master/example_prob_map.png)
 
-Here you can see a probability map the model drew for a 20-second audio of a highly overdriven guitar. Electric guitar has specific overtones which make its sound distinguishable from classic guitar and similar in a way to violin.  
+Here you can see a probability map the model drew for a 20-second audio of a highly overdriven guitar. Electric guitar has specific overtones which make its sound distinguishable from the acoustic guitar and similar in a way to the violin.  
 
 ## I'd like to create my own website to demonstrate the results of my ML-projects. How can I do it?
 
