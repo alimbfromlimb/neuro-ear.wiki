@@ -19,6 +19,8 @@ After that, you'll be redirected to a page with results, where you will see a pr
 
 ![](https://github.com/alimbfromlimb/neuro-ear/blob/master/example_prob_map.png)
 
+Here you can see a probability map the model drew for a 20-second audio of a highly overdriven guitar. Electric guitar has specific overtones which make its sound distinguishable from classic guitar and similar in a way to violin.  
+
 ## I'd like to create my own website to demonstrate the results of my ML-projects. How can I do it?
 
 All you have to do is:
