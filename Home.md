@@ -1,7 +1,8 @@
 # Documentation and FAQ
 
-UPD: A Russian version of the website is now available! Just click the "RUS" button to read it in Russian.
-UPD: Стала доступной русскоязычная версия сайта! Нажмите на кнопку "RUS" для перехода к ней.
+**UPD: A Russian version of the website is now available! Just click the "RUS" button to read it in Russian.**
+
+**UPD: Стала доступной русскоязычная версия сайта! Нажмите на кнопку "RUS" для перехода к ней.**
 
 ## What is the website https://bukharaev-alim.uk.r.appspot.com for?
 
