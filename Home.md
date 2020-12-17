@@ -20,7 +20,7 @@ After upload, you'll be redirected to a page with results, where you will see a 
 
 ![](https://github.com/alimbfromlimb/neuro-ear/blob/master/example_prob_map.png)
 
-Here you can see a probability map the model drew for a 20-second audio of a highly overdriven guitar. Electric guitar has specific overtones which make its sound distinguishable from the acoustic guitar and similar in a way to the violin.  
+Each rectangle represents probability of an accordion, a guitar, a piano and a violin to sound during the first 25 seconds of the track. The whiter is the rectangle, the bigger is the corresponding probability. Here you can see a probability map the model drew for a 20-second audio of a highly overdriven guitar. Electric guitar has specific overtones which make its sound distinguishable from the acoustic guitar and similar in a way to the violin.  
 
 ### I'd like to create my own website to demonstrate the results of my ML-projects. How can I do it?
 
