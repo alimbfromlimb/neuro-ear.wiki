@@ -10,7 +10,11 @@ I (Alim Bukharaev) wanted to be able to show my Machine Learning projects to my 
 
 ## What can I do with it?
 
-As for the only model uploaded at the moment, it is capable of performing musical instrument classification on .wav files. It is highly recommended that the audio is from 4 to 30 seconds long (for better performance and to avoid any crashes). To see what instruments are likely to be played on the audio file of your choice, go to https://bukharaev-alim.uk.r.appspot.com/classify , scroll down and click on the "Select audio" button, select the audio and click "Upload". After that, you'll be redirected to a page with results, where you will see a probability map, which looks something like that:
+As for the only model uploaded at the moment, it is capable of performing musical instrument classification on .wav files. It is highly recommended that the audio is from 4 to 30 seconds long (for better performance and to avoid any crashes). To see what instruments are likely to be played on the audio file of your choice, go to https://bukharaev-alim.uk.r.appspot.com/classify , scroll down and click on the "Select audio" button, select the audio and click "Upload".
+
+![](https://github.com/alimbfromlimb/neuro-ear/blob/master/select_wiki.png)
+
+After that, you'll be redirected to a page with results, where you will see a probability map, which looks something like that:
 
 
 ![](https://github.com/alimbfromlimb/neuro-ear/blob/master/example_prob_map.png)
