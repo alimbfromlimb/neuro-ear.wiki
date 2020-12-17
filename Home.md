@@ -12,7 +12,34 @@ I (Alim Bukharaev) wanted to be able to show my Machine Learning projects to my 
 
 As for the only model uploaded at the moment, it is capable of performing musical instrument classification on .wav files. It is highly recommended that the audio is from 4 to 30 seconds long (for better performance and to avoid any crashes).
 
-To classify a file of your choice, go to https://bukharaev-alim.uk.r.appspot.com/classify , scroll down and click on the "Select Audio" button, select the file you want to classify and click "Upload". After that, you will be redirected to a page with results.
+## I'd like to create my own website to demonstrate the results of my ML-projects. How can I do it?
 
+All you have to do is:
+1. Register on Google Cloud platform
+2. Install docker on your local machine
+3. Download this repo:
+
+```bash
+git clone https://github.com/alimbfromlimb/neuro-ear.git
+```
+
+Edit it according to your needs (write backend for your models and write appropriate description)
+
+4. Then test it locally using docker.
+
+```bash
+docker build -t neuro-ear neuro-ear/
+docker run -p 8080:8080 neuro-ear
+```
+
+5. If everything works as it should, upload it to the Google Cloud:
+
+```bash
+git clone https://github.com/alimbfromlimb/neuro-ear.git
+cd neuro-ear
+gcloud app deploy
+```
+
+Enjoy!
 
 
