@@ -2,7 +2,7 @@
 
 **UPD: Стала доступной русскоязычная версия сайта! Нажмите на кнопку "RUS" для перехода к ней.**
 
-### What is the website https://bukharaev-alim.uk.r.appspot.com for?
+### What is the website https://alimbfromlimb.oa.r.appspot.com for?
 
 I've always wanted to be able to show my Machine Learning projects to my friends, family and potential employers. Most importantly, it is crucial for me that these people are able to try the models out themselves. For that reason, an interactive website was written using the Google Cloud platform. At the moment, only one project is ready for use (Neuro-Ear per se, a model capable of musical instruments detection). All the front-end of the website was based on the Me & Family free Bootstrap Family Website Template https://bootstrapmade.com/family-multipurpose-html-bootstrap-template-free/ . They do beautiful free web templates, so I highly recommend checking them out.
 
@@ -10,7 +10,7 @@ I've always wanted to be able to show my Machine Learning projects to my friends
 
 ### What can I do with it?
 
-As for the only model uploaded at the moment, it is capable of performing musical instrument classification on .wav files. It is highly recommended that the audio is from 4 to 30 seconds long (for better performance and to avoid any crashes). To see what instruments are likely to be played on the audio file of your choice, go to https://bukharaev-alim.uk.r.appspot.com/classify , scroll down and click on the "Select audio" button, select the audio and click "Upload".
+As for the only model uploaded at the moment, it is capable of performing musical instrument classification on .wav files. It is highly recommended that the audio is from 4 to 30 seconds long (for better performance and to avoid any crashes). To see what instruments are likely to be played on the audio file of your choice, go to https://alimbfromlimb.oa.r.appspot.com , scroll down and click on the "Select audio" button, select the audio and click "Upload".
 
 ![](https://github.com/alimbfromlimb/neuro-ear/blob/master/select_wiki.png)
 
