@@ -2,7 +2,7 @@
 
 **UPD: Стала доступной русскоязычная версия сайта! Нажмите на кнопку "RUS" для перехода к ней.**
 
-### What is the website https://alimbfromlimb.oa.r.appspot.com for?
+### What is the website https://neuro-ear-project.an.r.appspot.com/classify for?
 
 I've always wanted to be able to show my Machine Learning projects to my friends, family and potential employers. Most importantly, it is crucial for me that these people are able to try the models out themselves. For that reason, an interactive website was written using the Google Cloud platform. At the moment, only one project is ready for use (Neuro-Ear per se, a model capable of musical instruments detection). All the front-end of the website was based on the Me & Family free Bootstrap Family Website Template https://bootstrapmade.com/family-multipurpose-html-bootstrap-template-free/ . They do beautiful free web templates, so I highly recommend checking them out.
 
